@@ -373,4 +373,6 @@ export const INTERNATIONAL_HUBS = [
 
 export const BOUTIQUE_IMAGE_URL = "/images/redwan-kiosk.jpg";
 
+export const VENDING_IMAGE_URL = "/images/redwan-vending.jpg";
+
 export const CTA_BOTTLE_IMAGE_URL = "/images/redwan-bottle.jpg";

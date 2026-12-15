@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Clock, Droplets, Sparkles } from "lucide-react";
+import { Clock, Droplets, Layers } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { Modal } from "@/components/ui/Modal";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
@@ -150,7 +150,7 @@ export function FragranceCard({ product, settings }: FragranceCardProps) {
 
               <div className="space-y-2.5 rounded-xl border border-[#DCE4F0] bg-white p-4">
                 <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#0B2E8A]">
-                  <Sparkles className="h-3.5 w-3.5 text-[#D8B282]" />
+                  <Layers className="h-3.5 w-3.5 text-[#D8B282]" />
                   Olfactory Pyramid
                 </div>
                 <div className="grid grid-cols-1 gap-2.5 text-xs">

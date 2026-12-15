@@ -171,6 +171,14 @@ export function Footer({ settings }: FooterProps) {
                 </li>
                 <li>
                   <Link
+                    href="/vending"
+                    className="hover:text-[#D8B282] transition-colors"
+                  >
+                    Smart Vending Machine
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/enquiry"
                     className="hover:text-[#D8B282] transition-colors"
                   >

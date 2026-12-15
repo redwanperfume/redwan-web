@@ -24,7 +24,12 @@ const ENQUIRY_TYPE_OPTIONS = [
   {
     value: "franchise",
     label: "Franchise Opportunity",
-    description: "Launch a flagship REDWAN Perfume boutique",
+    description: "Launch a flagship REDWAN Perfume kiosk or boutique",
+  },
+  {
+    value: "vending",
+    label: "Smart Vending Machine",
+    description: "24/7 automated perfume vending placement (malls, airports, hotels)",
   },
   {
     value: "product",
@@ -40,7 +45,7 @@ const ENQUIRY_TYPE_OPTIONS = [
 
 interface EnquiryFormProps {
   settings: SiteSettings;
-  defaultType?: EnquiryType;
+  defaultType?: EnquiryType | "vending";
   productName?: string;
   productId?: string;
 }
@@ -95,7 +100,7 @@ export function EnquiryForm({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          enquiry_type: enquiryType,
+          enquiry_type: enquiryType === "vending" ? "partner" : enquiryType,
           full_name: fullName.trim(),
           email: email.trim(),
           phone: phone.trim(),
@@ -103,7 +108,10 @@ export function EnquiryForm({
           city: city.trim(),
           country: country.trim(),
           product_id: productId ?? null,
-          product_name: productName ?? "",
+          product_name:
+            enquiryType === "vending"
+              ? "Smart Vending Machine"
+              : productName ?? "",
           message: message.trim(),
           source: "website",
         }),
@@ -228,7 +236,13 @@ export function EnquiryForm({
       />
 
       <div className="flex flex-col sm:flex-row gap-3 pt-2">
-        <Button type="submit" variant="primary" size="lg" loading={submitting} className="flex-1">
+        <Button
+          type="submit"
+          variant="primary"
+          size="lg"
+          loading={submitting}
+          className="w-full sm:flex-1"
+        >
           <Send className="h-4 w-4" />
           Submit Enquiry
         </Button>
@@ -237,7 +251,7 @@ export function EnquiryForm({
           variant="whatsapp"
           size="lg"
           onClick={handleWhatsAppDirect}
-          className="flex-1"
+          className="w-full sm:flex-1"
         >
           <WhatsAppIcon className="h-4 w-4" />
           Enquire via WhatsApp

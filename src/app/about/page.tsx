@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Award, Compass, Gem, Sparkles } from "lucide-react";
+import { ArrowRight, Award, Clock, Compass, Gem } from "lucide-react";
 import { StorefrontLayout } from "@/components/storefront/StorefrontLayout";
 import { BOUTIQUE_IMAGE_URL } from "@/lib/data/hardcoded-seed";
 import { getSiteSettings } from "@/lib/data/repository";
@@ -82,7 +82,7 @@ export default async function AboutPage() {
               body: "We source Grasse rose absolutes, aged Cambodian oud, Calabrian bergamot, and Australian sandalwood from trusted global estates.",
             },
             {
-              icon: Sparkles,
+              icon: Clock,
               title: "Extended Maceration",
               body: "Every extrait and eau de parfum undergoes patient cold maceration to achieve deep harmony and 10–16 hour skin longevity.",
             },

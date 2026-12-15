@@ -3,9 +3,12 @@ import Link from "next/link";
 import {
   ArrowRight,
   Building2,
+  Cpu,
+  CreditCard,
   Gem,
   Globe,
   Leaf,
+  MapPin,
   Network,
   Store,
 } from "lucide-react";
@@ -16,6 +19,7 @@ import {
   BOUTIQUE_IMAGE_URL,
   CTA_BOTTLE_IMAGE_URL,
   INTERNATIONAL_HUBS,
+  VENDING_IMAGE_URL,
 } from "@/lib/data/hardcoded-seed";
 import {
   getCollections,
@@ -323,20 +327,20 @@ export default async function HomePage() {
               kiosk or partner as an authorized distributor in your region.
             </p>
 
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 pt-1">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 pt-1">
               <Link
                 href="/business#distributor"
-                className="group flex items-center gap-4 rounded-2xl border border-[#DCE4F0] bg-white p-5 transition-all hover:border-[#0B2E8A] hover:shadow-md"
+                className="group flex items-center gap-3.5 rounded-2xl border border-[#DCE4F0] bg-white p-4 transition-all hover:border-[#0B2E8A] hover:shadow-md"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#0B2E8A]">
-                  <Store className="h-6 w-6" strokeWidth={1.6} />
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#0B2E8A]">
+                  <Store className="h-5 w-5" strokeWidth={1.6} />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-sm text-[#0B1324]">
-                    Distributor Opportunity
+                    Distributor
                   </p>
-                  <span className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-[#52607A] group-hover:text-[#0B2E8A]">
-                    Wholesale territories
+                  <span className="mt-0.5 inline-flex items-center gap-1 text-xs font-medium text-[#52607A] group-hover:text-[#0B2E8A]">
+                    Wholesale
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                   </span>
                 </div>
@@ -344,21 +348,118 @@ export default async function HomePage() {
 
               <Link
                 href="/business#franchise"
-                className="group flex items-center gap-4 rounded-2xl border border-[#DCE4F0] bg-white p-5 transition-all hover:border-[#0B2E8A] hover:shadow-md"
+                className="group flex items-center gap-3.5 rounded-2xl border border-[#DCE4F0] bg-white p-4 transition-all hover:border-[#0B2E8A] hover:shadow-md"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#0B2E8A]">
-                  <Building2 className="h-6 w-6" strokeWidth={1.6} />
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#EEF3FA] text-[#0B2E8A]">
+                  <Building2 className="h-5 w-5" strokeWidth={1.6} />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-sm text-[#0B1324]">
                     Franchise Kiosk
                   </p>
-                  <span className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-[#52607A] group-hover:text-[#0B2E8A]">
-                    Turnkey retail model
+                  <span className="mt-0.5 inline-flex items-center gap-1 text-xs font-medium text-[#52607A] group-hover:text-[#0B2E8A]">
+                    Retail model
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                   </span>
                 </div>
               </Link>
+
+              <Link
+                href="/vending"
+                className="group flex items-center gap-3.5 rounded-2xl border border-[#DCE4F0] bg-white p-4 transition-all hover:border-[#0B2E8A] hover:shadow-md"
+              >
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#0B2E8A] text-[#EBD2AF]">
+                  <Cpu className="h-5 w-5" strokeWidth={1.6} />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <p className="font-semibold text-sm text-[#0B1324]">
+                    Smart Vending
+                  </p>
+                  <span className="mt-0.5 inline-flex items-center gap-1 text-xs font-medium text-[#52607A] group-hover:text-[#0B2E8A]">
+                    24/7 automated
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =====================================================================
+          SMART AUTOMATED RETAIL — REDWAN PERFUME VENDING MACHINE
+      ===================================================================== */}
+      <section className="border-t border-[#DCE4F0] bg-white">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-6 space-y-5 order-2 lg:order-1">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#D4DFEE] bg-[#F8FAFD] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#0B2E8A]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#D8B282]" />
+                SMART AUTOMATED RETAIL
+              </div>
+              <h2 className="font-serif text-3xl sm:text-5xl font-semibold leading-tight text-[#0B1324]">
+                REDWAN Smart Perfume Vending
+              </h2>
+              <p className="text-sm sm:text-base leading-relaxed text-[#52607A]">
+                Experience the future of luxury fragrance retail. Our illuminated
+                smart vending machines deliver 24/7 automated 50 ml perfume sales
+                with zero staff overhead—built for high-footfall malls, airports,
+                luxury hotels, and lounges.
+              </p>
+
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 pt-1">
+                {[
+                  { icon: Cpu, title: "24/7 Automated", sub: "Zero staff needed" },
+                  { icon: CreditCard, title: "QR & Card Pay", sub: "Instant checkout" },
+                  { icon: MapPin, title: "Prime Venues", sub: "Malls & airports" },
+                ].map((feat) => {
+                  const Icon = feat.icon;
+                  return (
+                    <div
+                      key={feat.title}
+                      className="rounded-xl border border-[#DCE4F0] bg-[#F8FAFD] p-3.5"
+                    >
+                      <Icon className="h-4 w-4 text-[#0B2E8A]" />
+                      <p className="mt-2 text-xs font-bold text-[#0B1324]">
+                        {feat.title}
+                      </p>
+                      <p className="text-[11px] text-[#52607A]">{feat.sub}</p>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-col sm:flex-row flex-wrap gap-3 pt-2">
+                <Link
+                  href="/vending"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#0B2E8A] px-7 py-3.5 text-sm font-semibold text-white hover:bg-[#082268] transition-all active:scale-[0.98] shadow-sm shadow-[#0B2E8A]/20"
+                >
+                  Explore Vending Model
+                  <ArrowRight className="h-4 w-4 text-[#D8B282]" />
+                </Link>
+                <a
+                  href={buildWhatsAppUrl(
+                    settings.whatsapp_number,
+                    `Hello ${settings.brand_name}, I would like to enquire about placing a REDWAN Smart Perfume Vending Machine.`
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-[#CBD6E6] bg-white px-7 py-3.5 text-sm font-semibold text-[#0B1324] hover:border-[#169C46] hover:text-[#169C46] transition-all active:scale-[0.98]"
+                >
+                  <WhatsAppIcon className="h-4 w-4 text-[#169C46]" />
+                  WhatsApp Vending Desk
+                </a>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6 order-1 lg:order-2 flex justify-center lg:justify-end">
+              <div className="w-full max-w-md lg:max-w-lg overflow-hidden rounded-[24px] border border-[#DCE4F0] bg-[#06132B] shadow-xl shadow-[#0B2E8A]/12">
+                <img
+                  src={VENDING_IMAGE_URL}
+                  alt="REDWAN Perfume Smart Automated Vending Machine"
+                  className="aspect-[4/4] sm:aspect-[4/4] w-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>

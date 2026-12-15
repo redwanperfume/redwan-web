@@ -5,8 +5,8 @@ import {
   ArrowRight,
   FolderKanban,
   MessageSquareText,
+  Package,
   Settings,
-  Sparkles,
 } from "lucide-react";
 import { AdminShell } from "@/components/admin/AdminShell";
 import { Badge } from "@/components/ui/Badge";
@@ -61,7 +61,7 @@ export default async function AdminDashboardPage() {
               label: "Fragrances",
               value: products.length,
               href: "/admin/products",
-              icon: Sparkles,
+              icon: Package,
               sub: `${products.filter((p) => p.is_featured).length} featured`,
             },
             {

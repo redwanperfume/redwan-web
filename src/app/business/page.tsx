@@ -1,9 +1,13 @@
 import React from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
-import { Building2, CheckCircle2, Store } from "lucide-react";
+import { ArrowRight, Building2, CheckCircle2, Cpu, Store } from "lucide-react";
 import { StorefrontLayout } from "@/components/storefront/StorefrontLayout";
 import { EnquiryForm } from "@/components/storefront/EnquiryForm";
-import { BOUTIQUE_IMAGE_URL } from "@/lib/data/hardcoded-seed";
+import {
+  BOUTIQUE_IMAGE_URL,
+  VENDING_IMAGE_URL,
+} from "@/lib/data/hardcoded-seed";
 import { getSiteSettings } from "@/lib/data/repository";
 
 export const dynamic = "force-dynamic";
@@ -105,6 +109,63 @@ export default async function BusinessPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+
+        {/* Smart Vending Machine Feature Card */}
+        <div
+          id="vending"
+          className="scroll-mt-24 grid grid-cols-1 gap-8 lg:grid-cols-12 items-center rounded-3xl border border-[#DCE4F0] bg-[#06132B] p-6 sm:p-10 text-white shadow-lg"
+        >
+          <div className="lg:col-span-5">
+            <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#0A1D42]">
+              <img
+                src={VENDING_IMAGE_URL}
+                alt="REDWAN Smart Perfume Vending Machine"
+                className="aspect-[4/4] w-full object-cover"
+              />
+            </div>
+          </div>
+          <div className="lg:col-span-7 space-y-5">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-[#D8B282]">
+              <Cpu className="h-6 w-6" />
+            </div>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-widest text-[#D8B282]">
+                24/7 AUTOMATED LUXURY RETAIL
+              </p>
+              <h2 className="mt-1 font-serif text-3xl sm:text-4xl font-semibold text-white">
+                Smart Perfume Vending Machine
+              </h2>
+            </div>
+            <p className="text-sm sm:text-base leading-relaxed text-[#C8D4E8]">
+              Deploy sleek, illuminated REDWAN automated vending machines in
+              high-footfall venues. Customers browse 50 ml fragrances on the
+              interactive touchscreen, pay via QR Code or Card, and collect
+              their bottle in seconds—with zero staffing overhead.
+            </p>
+            <ul className="space-y-2.5 text-sm text-[#DCE6F7]">
+              {[
+                "24/7 unmanned operation with compact luxury footprint",
+                "Touchscreen perfume selection + instant QR / contactless card payment",
+                "Ideal for shopping malls, airports, luxury hotels, lounges & IT parks",
+                "Real-time inventory tracking & direct stock replenishment from REDWAN",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2.5">
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#D8B282]" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="pt-2">
+              <Link
+                href="/vending"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#D8B282] px-7 py-3.5 text-sm font-semibold text-[#06132B] hover:bg-[#CAA06C] transition-all active:scale-[0.98]"
+              >
+                View Full Vending Details
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
 

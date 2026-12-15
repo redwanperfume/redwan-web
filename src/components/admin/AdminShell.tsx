@@ -11,8 +11,8 @@ import {
   LogOut,
   Menu,
   MessageSquareText,
+  Package,
   Settings,
-  Sparkles,
   X,
 } from "lucide-react";
 import { toast } from "sonner";
@@ -24,7 +24,7 @@ import type { AdminUser } from "@/types/database";
 const ADMIN_NAV = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { href: "/admin/collections", label: "Collections", icon: FolderKanban },
-  { href: "/admin/products", label: "Fragrances", icon: Sparkles },
+  { href: "/admin/products", label: "Fragrances", icon: Package },
   { href: "/admin/enquiries", label: "Enquiries", icon: MessageSquareText },
   { href: "/admin/settings", label: "Contact & Settings", icon: Settings },
 ];

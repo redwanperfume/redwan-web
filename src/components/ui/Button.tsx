@@ -6,7 +6,14 @@ import { cn } from "@/lib/utils";
 
 export interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary" | "gold" | "outline" | "ghost" | "danger" | "whatsapp";
+  variant?:
+    | "primary"
+    | "secondary"
+    | "gold"
+    | "outline"
+    | "ghost"
+    | "danger"
+    | "whatsapp";
   size?: "sm" | "md" | "lg";
   loading?: boolean;
   fullWidth?: boolean;
@@ -26,13 +33,13 @@ const variantClasses: Record<NonNullable<ButtonProps["variant"]>, string> = {
   danger:
     "bg-red-600 text-white hover:bg-red-700 shadow-sm border border-red-600",
   whatsapp:
-    "bg-[#169C46] text-white hover:bg-[#128139] shadow-sm border border-[#169C46]",
+    "bg-[#169C46] text-white hover:bg-[#128139] shadow-sm shadow-[#169C46]/20 border border-[#169C46]",
 };
 
 const sizeClasses: Record<NonNullable<ButtonProps["size"]>, string> = {
-  sm: "h-9 px-3.5 text-xs rounded-lg gap-1.5",
-  md: "h-11 px-5 text-sm rounded-xl gap-2",
-  lg: "h-12 px-6 text-sm rounded-full gap-2.5",
+  sm: "min-h-9 py-2 px-4 text-xs rounded-lg gap-1.5",
+  md: "min-h-11 py-2.5 px-5 text-sm rounded-xl gap-2",
+  lg: "min-h-12 py-3.5 px-7 text-sm font-semibold rounded-full gap-2.5",
 };
 
 export function Button({
@@ -49,7 +56,7 @@ export function Button({
     <button
       disabled={disabled || loading}
       className={cn(
-        "inline-flex items-center justify-center font-medium transition-all duration-200 cursor-pointer disabled:opacity-55 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B2E8A] focus-visible:ring-offset-2",
+        "inline-flex shrink-0 items-center justify-center whitespace-nowrap font-medium transition-all duration-200 cursor-pointer active:scale-[0.98] disabled:opacity-55 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B2E8A] focus-visible:ring-offset-2",
         variantClasses[variant],
         sizeClasses[size],
         fullWidth && "w-full",
