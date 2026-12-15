@@ -92,7 +92,7 @@ export default async function VendingDetailPage() {
                 <img
                   src={VENDING_IMAGE_URL}
                   alt="REDWAN Smart Perfume Vending Machine"
-                  className="aspect-[4/4] w-full object-cover"
+                  className="w-full h-auto block"
                 />
               </div>
             </div>

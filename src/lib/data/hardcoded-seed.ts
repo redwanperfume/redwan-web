@@ -336,38 +336,38 @@ export const INTERNATIONAL_HUBS = [
   {
     country: "Switzerland",
     flagCode: "CH",
-    specialty: "Precision Aroma Chemistry & Fine Botanicals",
+    specialty: "Precision Aroma Chemistry",
     description:
       "Swiss molecular perfumery labs providing ultra-pure aroma molecules and stringent IFRA compliance testing.",
     image_url:
-      "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=700&q=85",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=85",
   },
   {
     country: "Canada",
     flagCode: "CA",
-    specialty: "North American Distribution & Formulation R&D",
+    specialty: "Formulation & Packaging R&D",
     description:
       "Cold-maceration research and sustainable packaging engineering tailored for global retail resilience.",
     image_url:
-      "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=700&q=85",
+      "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=800&q=85",
   },
   {
     country: "France",
     flagCode: "FR",
-    specialty: "Grasse Haute Parfumerie & Natural Absolutes",
+    specialty: "Grasse Haute Parfumerie",
     description:
       "Direct partnerships with heritage Grasse extraction houses for jasmine, centifolia rose, and iris butter.",
     image_url:
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=85",
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=85",
   },
   {
     country: "Australia",
     flagCode: "AU",
-    specialty: "Rare Sandalwood & Botanical Distillations",
+    specialty: "Rare Botanical Distillations",
     description:
       "Ethically cultivated Australian sandalwood, eucalyptus, and native citrus oils with full traceability.",
     image_url:
-      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=700&q=85",
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=85",
   },
 ];
 

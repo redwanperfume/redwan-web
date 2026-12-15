@@ -14,11 +14,11 @@ import {
 } from "lucide-react";
 import { StorefrontLayout } from "@/components/storefront/StorefrontLayout";
 import { FragranceCard } from "@/components/storefront/FragranceCard";
+import { InternationalExpertiseSection } from "@/components/storefront/InternationalExpertiseSection";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import {
   BOUTIQUE_IMAGE_URL,
   CTA_BOTTLE_IMAGE_URL,
-  INTERNATIONAL_HUBS,
   VENDING_IMAGE_URL,
 } from "@/lib/data/hardcoded-seed";
 import {
@@ -29,13 +29,6 @@ import {
 import { buildWhatsAppUrl } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
-
-const FLAG_EMOJI: Record<string, string> = {
-  CH: "🇨🇭",
-  CA: "🇨🇦",
-  FR: "🇫🇷",
-  AU: "🇦🇺",
-};
 
 export default async function HomePage() {
   const [settings, collections, featuredProducts] = await Promise.all([
@@ -245,59 +238,9 @@ export default async function HomePage() {
       )}
 
       {/* =====================================================================
-          INTERNATIONAL EXPERTISE (DEEP ROYAL NAVY BAND)
+          INTERNATIONAL EXPERTISE — INTERACTIVE GLOBAL ORIGIN ATLAS
       ===================================================================== */}
-      <section className="bg-[#06132B] text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-4 space-y-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#D8B282]">
-                CRAFTED THROUGH
-              </p>
-              <h2 className="font-serif text-3xl sm:text-5xl font-semibold leading-tight text-white">
-                International Expertise
-              </h2>
-              <p className="text-sm sm:text-base leading-relaxed text-[#A9BAD6]">
-                Our fragrances are developed with world-class ingredient houses
-                and perfumery partners across global fragrance capitals.
-              </p>
-              <div className="pt-2">
-                <Link
-                  href="/about"
-                  className="inline-flex h-11 items-center gap-2.5 rounded-full border border-[#D8B282]/50 px-6 text-sm font-medium text-white hover:bg-[#D8B282] hover:text-[#06132B] transition-colors"
-                >
-                  Our Craft Story
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="lg:col-span-8">
-              <div className="grid grid-cols-2 gap-3.5 sm:gap-4 sm:grid-cols-4">
-                {INTERNATIONAL_HUBS.map((hub) => (
-                  <Link
-                    key={hub.country}
-                    href="/about"
-                    className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0A1D42] transition-transform duration-300 hover:-translate-y-1"
-                  >
-                    <div className="aspect-[4/3] overflow-hidden">
-                      <img
-                        src={hub.image_url}
-                        alt={hub.country}
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                    <div className="flex items-center justify-center gap-2 px-3 py-3 text-xs sm:text-sm font-medium text-white">
-                      <span aria-hidden="true">{FLAG_EMOJI[hub.flagCode]}</span>
-                      <span>{hub.country}</span>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <InternationalExpertiseSection />
 
       {/* =====================================================================
           BUSINESS OPPORTUNITY (REAL REDWAN KIOSK SHOWCASE)
@@ -309,7 +252,7 @@ export default async function HomePage() {
               <img
                 src={BOUTIQUE_IMAGE_URL}
                 alt="REDWAN Perfume Retail Kiosk Experience"
-                className="aspect-[4/5] w-full object-cover object-top"
+                className="w-full h-auto block"
               />
             </div>
           </div>
@@ -457,7 +400,7 @@ export default async function HomePage() {
                 <img
                   src={VENDING_IMAGE_URL}
                   alt="REDWAN Perfume Smart Automated Vending Machine"
-                  className="aspect-[4/4] sm:aspect-[4/4] w-full object-cover"
+                  className="w-full h-auto block"
                 />
               </div>
             </div>

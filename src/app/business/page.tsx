@@ -122,7 +122,7 @@ export default async function BusinessPage() {
               <img
                 src={VENDING_IMAGE_URL}
                 alt="REDWAN Smart Perfume Vending Machine"
-                className="aspect-[4/4] w-full object-cover"
+                className="w-full h-auto block"
               />
             </div>
           </div>
@@ -189,7 +189,7 @@ export default async function BusinessPage() {
               <img
                 src={BOUTIQUE_IMAGE_URL}
                 alt="REDWAN Perfume Kiosk"
-                className="aspect-[4/4] w-full object-cover object-top"
+                className="w-full h-auto block"
               />
             </div>
           </div>

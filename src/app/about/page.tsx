@@ -56,7 +56,7 @@ export default async function AboutPage() {
                 <img
                   src={BOUTIQUE_IMAGE_URL}
                   alt="REDWAN Perfume Retail Kiosk"
-                  className="aspect-[4/4] sm:aspect-[16/11] w-full object-cover object-top"
+                  className="w-full h-auto block"
                 />
               </div>
             </div>
